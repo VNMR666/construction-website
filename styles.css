@@ -1,6 +1,7 @@
 :root {
   --primary: #e97824;
   --primary-dark: #cb6318;
+  --accent: #f59e0b;
   --text: #1e293b;
   --muted: #64748b;
   --bg: #f8fafc;
@@ -81,11 +82,31 @@ h1 {
   font-size: 1.05rem;
 }
 
+
+.hero-trust-points {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 1.2rem 0 0;
+  padding: 0;
+}
+
+.hero-trust-points li {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #f8fafc;
+  border-radius: 999px;
+  padding: 0.38rem 0.82rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
 .hero-actions {
   display: flex;
   gap: 0.8rem;
   flex-wrap: wrap;
-  margin-top: 1.5rem;
+  margin-top: 1.3rem;
 }
 
 .btn {
@@ -109,6 +130,16 @@ h1 {
 .btn-outline {
   background: transparent;
   border: 1px solid #cbd5e1;
+}
+
+.btn-primary-cta {
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  box-shadow: 0 12px 24px rgba(245, 158, 11, 0.36);
+  padding: 0.95rem 1.35rem;
+}
+
+.btn-primary-cta:hover {
+  box-shadow: 0 16px 28px rgba(245, 158, 11, 0.42);
 }
 
 .btn-sm {
